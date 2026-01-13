@@ -21,7 +21,7 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
+1. Sample type: 
 2. Sample size
 3. Target population
 4. Sampling frame
@@ -40,25 +40,30 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+To understand the reasons behind of high turnover rate among entry- and lower-level positions in current company(large tech company), and what changes can be made to adjust this situation.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population-All current employees working at entry and low-level positions in the company.
+Sampling frame-From the company's human resource employee roster, which includes a complete list of all employees at their entry- and lower-level positions.
+Sampling units-Individual at entry- and lower-level employees selected from the HR employee roster.
+Observation units-Individual survey respondents, as information on working conditions, reasons for potential turnover, and job satisfaction is collected at the employee level.
+
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
+1. Your overall job satisfaction:  Very dissatisfied, dissatisfied, Neutral, Satisfied, Satisfied
+2. What things makde you unsatisfied if possible: 1. Inadequate salary 2. Excessive workload. 3. Unfriendly or unsupportive work environment 4. Misalignment of values with leadership 5. Limited opportunities for career development 6. All of the above
+3. Have you ever thought about leaving your current position within the next 12 months? 1. Yes 2. No 3. Unsure
+4. If possible, what would you wish us to improve, write your answers here...
+5. To what extent do you feel valued and recognized for your contributions at work? 1. Not at all 2. Slightly 3. Moderately 4. Very 5. Extremely
 6. write your question here... (optional)
 7. write your question here... (optional)
 8. write your question here... (optional)
@@ -71,7 +76,32 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Cross-sectional probability sample survey
+2. Sample size:A field sample of approximatively 50,000 units 
+3. Target population: All persons aged 15 years and over living in private households in Canada, excluding residents of the Yukon, Northwest Territories and Nunavut and full time residents of institutions.
+4. Sampling frame:It uses a frame that combines landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame. Records on the frame are groups of one or several telephone numbers associated with the same address (or single telephone number in the case a link between a telephone number and an address could not be established).
+
+5. Survey mode(s) :Data are collected through direct respondent interviews via: 1. Computer assisted telephone interviewing (CATI) 2. Electronic self-administered questionnaire
+6. Timeline: The 2018 round is collected from 2018-09-04 to 2018-12-28
+7. Response rate:The overall response rate is 41.9%
+
+8. Weights:WGHT_PER is the basic weighting factor for analysis at the person level, i.e. to calculate estimates of the number of persons (non-institutionalized and aged 15 or over) having one or several given characteristics.
+In addition to the estimation weights, bootstrap weights have been created for the purpose of design-based variance estimation.
+
+9. Data processing: After collection, data is recorded according to Statistics Canada standards. A public use microdata file (PUMF) is created with anonymized individual responses and associated documentation.
+
+10. Cleaning, imputation, etc: Before release, responses in the 2018 survey are subject to editing for consistency and valid response ranges. Automated and manual edits, including flow and family consistency checks, identify and correct problematic entries. Missing or partial responses are imputed using donor-based methods that select the most similar records to fill missing values, and administrative data is used for some variables such as income.
+11. Sources of error:  Sampling error (variation due to sampling rather than full enumeration), coverage error (exclusion of households without telephone coverage or institutionalized persons), non-response error (bias from individuals who did not participate), processing errors (respondent misinterpretation, coding issues).
+
+12. Limitations, known biases, etc: First, the survey excludes individuals living in institutions and residents of the territories, which limits the generalizability of findings to the full Canadian population. Second, the reliance on telephone and online data collection may introduce coverage bias, particularly among populations with limited access to telephones or the internet. Third, the overall response rate is moderate, raising the possibility of non-response bias if respondents differ systematically from non-respondents in their volunteering or charitable behaviors.
+
+In addition, the survey relies heavily on self-reported information, which is subject to recall bias, especially for sensitive or socially valued behaviors such as volunteering and charitable giving. Respondents may over-report socially desirable activities. Finally, changes in survey mode and questionnaire design across GSS cycles may limit direct comparability with earlier surveys, requiring caution when interpreting trends over time.
+
+13. Link to documentation and any additional sources used
+1) Statistics Canada. General Social Survey - Giving, Volunteering and Participating (GSS GVP),2018 [Internet Access].https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+2) Statistics Canada. General Social Survey - Caregiving and Care Receiving (GSS),2013 [Internet Access].https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getMainChange&Id=492973
+3)Statistics Canada.General Social Survey – Public Use Microdata Files,2025 [Internet Access].https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm
+
 ```
 
 ## Rubric
